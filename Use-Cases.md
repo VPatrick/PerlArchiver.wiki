@@ -1,6 +1,8 @@
 ## Diagramm
 ![Use-Case-Diagramm](./perlarchiver_use_case.png)
 
+Das Diagramm kann in http://draw.io/ als XML-Datei importiert und bearbeitet werden.
+
 ## Use-Case-Spezifikation
 
 |           A           |    B   |
