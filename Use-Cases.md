@@ -9,10 +9,10 @@ Das Diagramm kann in http://draw.io/ als XML-Datei importiert und bearbeitet wer
 |:--------------------- |:------ |
 | **Aktor**             | Anwender |
 | **Ziel**              | Es soll ein Archiv von einem Verzeichnis mit den Unterverzeichnissen erstellt werden. |
-| **Vorbedingungen**    | Das Verzeichnis, von dem das Archiv erstellt werden soll muss vorhanden sein. Das Verzeichnis, in dem das Archiv erstllt werden soll muss vorhanden sein. |
-| **Interaktionsfolge** | Verzeichnis erstellen und Dateien kopieren. Wenn schon ein Archiv vorhanden ist, dann Verzeichnis erstellen, Dateien kopieren und die vom alten Verzeichnis aus auf die Dateien des neuen Verzeichnisses verlinken.
-| **Regel**             | Zielverzeichnis muss vorhanden sein. |
-| **Nachbedingungen**   | Ein Archiv wurde, gemäß den Regeln, erstellt. |
+| **Vorbedingungen**    |Das Verzeichnis, von dem das Archiv erstellt werden soll muss vorhanden sein. Das Verzeichnis, in dem das Archiv erstllt werden soll muss vorhanden sein. |
+| **Interaktionsfolge** |Verzeichnis erstellen und Dateien kopieren. Wenn schon ein Archiv vorhanden ist, dann Verzeichnis erstellen, Dateien kopieren und die vom alten Verzeichnis aus auf die Dateien des neuen Verzeichnisses verlinken.
+| **Regeln**             | Das Zielverzeichnis muss vorhanden sein. Das Zielverzeichnis darf kein Unterverzeichnis vom Quellverzeichnis sein. |
+| **Nachbedingungen**   |Ein Archiv wurde, gemäß den Regeln, erstellt. |
 
 |      Use Case         | Restore |
 |:--------------------- |:------- |
